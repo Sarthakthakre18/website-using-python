@@ -9,13 +9,12 @@ def compute_total(price: float, quantity: int) -> float:
          += shorthand.
     Return the final value of `subtotal`.
     """
-    
     subtotal = price * quantity
     tax = subtotal * 0.08
     subtotal += tax
 
     return subtotal
-
+   
 
 def swap_two_variables(a, b):
     """
@@ -31,10 +30,10 @@ def swap_two_variables(a, b):
     (After swapping, `a` should now hold what `b` originally
     held, and `b` should hold what `a` originally held.)
     """
-    temp = a 
+    temp = a
     a = b
     b = temp
+     
+    
 
-    return a,b
-
-    print(swap_two_variables(10, 13))
+    return (a, b)
